@@ -1,11 +1,10 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=26&duration=3200&pause=900&color=4DB5FF&center=true&vCenter=true&width=600&height=90&lines=Hi%2C+I%27m+Michael+Robert;Fullstack+Developer;React+%C2%B7+TypeScript+%C2%B7+Node+%C2%B7+Electron;I+build+and+ship+real+products" alt="Michael Robert — Full Stack Developer" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=26&duration=3200&pause=900&color=4DB5FF&center=true&vCenter=true&width=600&height=90&lines=Hi%2C+I%27m+Michael+Robert;Fullstack+Developer;AI-assisted+product+builder;Vibecoding+with+engineering" alt="Michael Robert — Full Stack Developer" />
 
 **Desenvolvedor Full Stack** · Jacareí, Brasil
 
-Construo aplicações de ponta a ponta — da interface ao banco de dados —<br />
-com foco em **React**, **TypeScript**, **Node.js** e **Electron**.
+Construo aplicações de ponta a ponta — da ideia ao instalador — com **React**, **TypeScript**, **Node.js** e **Electron**, usando IA como alavanca e engenharia na direção.
 
 </div>
 
@@ -16,10 +15,36 @@ com foco em **React**, **TypeScript**, **Node.js** e **Electron**.
 Sempre fui fascinado por tecnologia e pelo poder que ela tem de gerar inovação e oportunidades na vida das pessoas. Formado em **Desenvolvimento Web Full Stack pela [Trybe](https://www.betrybe.com/)**, hoje levo projetos do zero ao instalador: interface, regras de negócio, persistência, testes e distribuição.
 
 - 🖥️ Construindo aplicativos **desktop** com Electron, React e TypeScript
+- 🤖 Programo com IA todos os dias: **vibecoding com engenharia**, não no piloto automático
 - 🧩 Interesse em **arquitetura de software**, análise de dados e ferramentas para criadores de conteúdo
 - 🔒 Privacidade por padrão: dados locais, sem contas e sem servidores quando não é necessário
 - ✅ Gosto de entregar com **testes automatizados** e documentação de uso
 - 💬 Aberto a oportunidades e projetos freelance
+
+---
+
+## 🤖 Vibecoding com engenharia
+
+Programar com IA é hoje a minha forma favorita de trabalhar. Gosto do ciclo: imagino um produto, converso com o agente e vejo a coisa nascer no mesmo dia. Mas vibecoding só vira entrega de verdade quando alguém responde pelo que foi escrito — então trato o agente como um par de programação muito rápido e muito confiante, nunca como piloto automático.
+
+| A IA acelera | Eu respondo por |
+| --- | --- |
+| Primeira versão, boilerplate e refatorações amplas | Arquitetura, modelagem de dados e decisões de produto |
+| Exploração de bibliotecas, APIs e padrões | Leitura e revisão de cada linha que entra no repositório |
+| Casos de teste repetitivos e textos de interface | Estratégia de testes, depuração e correção de edge cases |
+| Prototipagem de UI e experimentos descartáveis | Segurança, privacidade e o que vai no instalador |
+
+Nada de código que eu não entendo, dependência sem motivo ou release sem teste — e sem esconder que a IA faz parte do processo. Ela acelera a digitação; o julgamento continua sendo meu.
+
+Meu processo, na prática:
+
+1. **Escrevo o problema** e o que conta como "pronto" antes de gerar código.
+2. **Desenho o modelo de dados e as fronteiras** — IPC, persistência, permissões.
+3. **Itero com o agente em ciclos curtos**, rodando testes a cada passo.
+4. **Reviso, refatoro e assumo o código**: se eu não sei explicar uma linha, ela não fica.
+5. **Empacoto e documento** até virar um `.exe` que alguém instala sem pedir ajuda.
+
+Foi assim que o **Nappy Bets** saiu com 61 testes automatizados, migração de schema e backup automático, e o **Nexus Coach** com overlay estável, atalhos globais e click-through validado em jogo real. IA na velocidade, engenharia na direção.
 
 ---
 
@@ -104,6 +129,13 @@ São 173 campeões, zonas de alcance, cones, rotas, presets de coaching e atalho
 
 <img src="https://img.shields.io/badge/electron-%232B2E3A.svg?style=for-the-badge&logo=electron&logoColor=9FEAF9" alt="Electron" />
 <img src="https://img.shields.io/badge/electron--builder-%2347848F.svg?style=for-the-badge&logo=electron&logoColor=white" alt="electron-builder" />
+
+<h3>IA e produtividade</h3>
+
+<img src="https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=claude&logoColor=white" alt="Claude" />
+<img src="https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white" alt="OpenAI" />
+<img src="https://img.shields.io/badge/GitHub%20Copilot-000000?style=for-the-badge&logo=githubcopilot&logoColor=white" alt="GitHub Copilot" />
+<img src="https://img.shields.io/badge/Cursor-000000?style=for-the-badge&logo=cursor&logoColor=white" alt="Cursor" />
 
 <h3>Testes e ferramentas</h3>
 
