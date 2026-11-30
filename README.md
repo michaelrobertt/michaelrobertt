@@ -69,10 +69,6 @@ As contas ficam em uma base local cifrada com **Argon2id + XChaCha20-Poly1305** 
 
 [⬇️ Instalador](https://github.com/michaelrobertt/kindred/releases/latest) · [Código-fonte](https://github.com/michaelrobertt/kindred) · [Documentação](https://github.com/michaelrobertt/kindred#recursos)
 
-<br />
-
-<img src="https://raw.githubusercontent.com/michaelrobertt/kindred/main/docs/screenshot-dashboard.png" alt="Painel do KINDRED com sessão ao vivo e ranqueadas" width="100%" />
-
 ---
 
 ## 🧩 Outros projetos em destaque
