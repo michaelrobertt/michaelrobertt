@@ -58,7 +58,7 @@ Foi assim que o **KINDRED** saiu com 65 testes automatizados, base local cifrada
 <p>
   <img src="https://img.shields.io/github/v/release/michaelrobertt/kindred?style=flat-square&label=release&color=C8FF3D&labelColor=111315" alt="Versão do KINDRED" />
   <img src="https://img.shields.io/badge/Windows-10%20%7C%2011%20x64-0078D4?style=flat-square&logo=windows11&logoColor=white" alt="Windows 10 e 11 x64" />
-  <img src="https://img.shields.io/badge/Tauri-2-24C8DB?style=flat-square&logo=tauri&logoColor=white" alt="Tauri 2" />
+  <img src="https://img.shields.io/badge/100%25-local-C8FF3D?style=flat-square&labelColor=111315" alt="100% local" />
 </p>
 
 Companheiro local para **League of Legends** no Windows: sessão ao vivo da LCU, contas com login assistido, perfil, campeões, emblemas, amigos e automação de pick/ban por prioridade de rota em uma janela compacta — **sem nuvem, telemetria ou plugins no jogo**.
