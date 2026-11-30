@@ -4,7 +4,9 @@
 
 **Desenvolvedor Full Stack** · Jacareí, Brasil
 
-Construo aplicações de ponta a ponta — da ideia ao instalador — com **React**, **TypeScript**, **Node.js** e **Electron**, usando IA como alavanca e engenharia na direção.
+Construo aplicações de ponta a ponta — da ideia ao instalador — com **React**, **TypeScript**, **Node.js**, **Electron** e **Tauri/Rust**, usando IA como alavanca e engenharia na direção.
+
+**Projeto principal:** [KINDRED](https://github.com/michaelrobertt/kindred) — companheiro local para League of Legends.
 
 </div>
 
@@ -14,7 +16,8 @@ Construo aplicações de ponta a ponta — da ideia ao instalador — com **Reac
 
 Sempre fui fascinado por tecnologia e pelo poder que ela tem de gerar inovação e oportunidades na vida das pessoas. Formado em **Desenvolvimento Web Full Stack pela [Trybe](https://www.betrybe.com/)**, hoje levo projetos do zero ao instalador: interface, regras de negócio, persistência, testes e distribuição.
 
-- 🖥️ Construindo aplicativos **desktop** com Electron, React e TypeScript
+- 🐺 Mantendo o **[KINDRED](https://github.com/michaelrobertt/kindred)** como projeto principal: app desktop em Tauri 2 + Rust para League of Legends
+- 🖥️ Construindo aplicativos **desktop** com Electron, React, TypeScript, Tauri e Rust
 - 🤖 Programo com IA todos os dias: **vibecoding com engenharia**, não no piloto automático
 - 🧩 Interesse em **arquitetura de software**, análise de dados e ferramentas para criadores de conteúdo
 - 🔒 Privacidade por padrão: dados locais, sem contas e sem servidores quando não é necessário
@@ -44,11 +47,35 @@ Meu processo, na prática:
 4. **Reviso, refatoro e assumo o código**: se eu não sei explicar uma linha, ela não fica.
 5. **Empacoto e documento** até virar um `.exe` que alguém instala sem pedir ajuda.
 
-Foi assim que o **Nappy Bets** saiu com 61 testes automatizados, migração de schema e backup automático, e o **Nexus Coach** com overlay estável, atalhos globais e click-through validado em jogo real. IA na velocidade, engenharia na direção.
+Foi assim que o **KINDRED** saiu com 65 testes automatizados, base local cifrada e instalador Windows validado; o **Nappy Bets** com 61 testes, migração de schema e backup automático; e o **Nexus Coach** com overlay estável, atalhos globais e click-through validado em jogo real. IA na velocidade, engenharia na direção.
 
 ---
 
-## 🚀 Projetos em destaque
+## 🚀 Projeto principal
+
+### 🐺 [KINDRED](https://github.com/michaelrobertt/kindred)
+
+<p>
+  <img src="https://img.shields.io/github/v/release/michaelrobertt/kindred?style=flat-square&label=release&color=C8FF3D&labelColor=111315" alt="Versão do KINDRED" />
+  <img src="https://img.shields.io/badge/Windows-10%20%7C%2011%20x64-0078D4?style=flat-square&logo=windows11&logoColor=white" alt="Windows 10 e 11 x64" />
+  <img src="https://img.shields.io/badge/Tauri-2-24C8DB?style=flat-square&logo=tauri&logoColor=white" alt="Tauri 2" />
+</p>
+
+Companheiro local para **League of Legends** no Windows: sessão ao vivo da LCU, contas com login assistido, perfil, campeões, emblemas, amigos e automação de pick/ban por prioridade de rota em uma janela compacta — **sem nuvem, telemetria ou plugins no jogo**.
+
+As contas ficam em uma base local cifrada com **Argon2id + XChaCha20-Poly1305** e modo DPAPI por dispositivo. O app conversa apenas com a LCU, em loopback.
+
+`Tauri 2` `Rust` `JavaScript` `LCU` `NSIS` · 65 testes automatizados
+
+[⬇️ Instalador](https://github.com/michaelrobertt/kindred/releases/latest) · [Código-fonte](https://github.com/michaelrobertt/kindred) · [Documentação](https://github.com/michaelrobertt/kindred#recursos)
+
+<br />
+
+<img src="https://raw.githubusercontent.com/michaelrobertt/kindred/main/docs/screenshot-dashboard.png" alt="Painel do KINDRED com sessão ao vivo e ranqueadas" width="100%" />
+
+---
+
+## 🧩 Outros projetos em destaque
 
 ### 🎯 [Nappy Bets](https://github.com/michaelrobertt/NappyBets)
 
@@ -129,6 +156,8 @@ São 173 campeões, zonas de alcance, cones, rotas, presets de coaching e atalho
 
 <img src="https://img.shields.io/badge/electron-%232B2E3A.svg?style=for-the-badge&logo=electron&logoColor=9FEAF9" alt="Electron" />
 <img src="https://img.shields.io/badge/electron--builder-%2347848F.svg?style=for-the-badge&logo=electron&logoColor=white" alt="electron-builder" />
+<img src="https://img.shields.io/badge/tauri-%2324C8DB.svg?style=for-the-badge&logo=tauri&logoColor=white" alt="Tauri" />
+<img src="https://img.shields.io/badge/rust-%23000000.svg?style=for-the-badge&logo=rust&logoColor=white" alt="Rust" />
 
 <h3>IA e produtividade</h3>
 
