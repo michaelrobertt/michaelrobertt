@@ -47,7 +47,7 @@ Meu processo, na prática:
 4. **Reviso, refatoro e assumo o código**: se eu não sei explicar uma linha, ela não fica.
 5. **Empacoto e documento** até virar um `.exe` que alguém instala sem pedir ajuda.
 
-Foi assim que o **PhoenixLiveBypass** saiu com 39 testes e consumo medido de cerca de 0,1% de CPU; o **KINDRED** com 65 testes automatizados, base local cifrada e instalador Windows validado; o **Nappy Bets** com 61 testes, migração de schema e backup automático; e o **Nexus Coach** com overlay estável, atalhos globais e click-through validado em jogo real. IA na velocidade, engenharia na direção.
+Foi assim que o **PhoenixLiveBypass** saiu com 41 testes, instalador e consumo medido de cerca de 0,1% de CPU; o **KINDRED** com 65 testes automatizados, base local cifrada e instalador Windows validado; o **Nappy Bets** com 61 testes, migração de schema e backup automático; e o **Nexus Coach** com overlay estável, atalhos globais e click-through validado em jogo real. IA na velocidade, engenharia na direção.
 
 ---
 
@@ -78,9 +78,9 @@ Devolve o **Go Live e a câmera** no **Discord Phoenix** para quem está no Bras
 | --- | --- |
 | <img src="https://raw.githubusercontent.com/michaelrobertt/PhoenixLiveBypass/main/docs/prints/config.png" alt="Janela de configurações do PhoenixLiveBypass" /> | <img src="https://raw.githubusercontent.com/michaelrobertt/PhoenixLiveBypass/main/docs/prints/ajuda.png" alt="Explicação do túnel que vale só para o Discord" /> |
 
-`Rust` `Tauri 2` `WireGuard` `WireSock` `TypeScript` · 39 testes automatizados · fork do [GoLiveBypass](https://github.com/bezumiya/GoLiveBypass)
+`Rust` `Tauri 2` `WireGuard` `WireSock` `TypeScript` · 41 testes automatizados · instalador testado em Windows limpo · fork do [GoLiveBypass](https://github.com/bezumiya/GoLiveBypass)
 
-[⬇️ Baixar para Windows](https://github.com/michaelrobertt/PhoenixLiveBypass/releases/latest) · [Código-fonte](https://github.com/michaelrobertt/PhoenixLiveBypass) · [Como usar](https://github.com/michaelrobertt/PhoenixLiveBypass#como-usar)
+[⬇️ Baixar o instalador para Windows](https://github.com/michaelrobertt/PhoenixLiveBypass/releases/latest/download/PhoenixLiveBypass-Instalador.exe) · [Código-fonte](https://github.com/michaelrobertt/PhoenixLiveBypass) · [Como instalar](https://github.com/michaelrobertt/PhoenixLiveBypass#como-instalar)
 
 ---
 
