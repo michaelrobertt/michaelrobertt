@@ -69,7 +69,7 @@ Devolve o **Go Live e a câmera** no **Discord Phoenix** para quem está no Bras
 **Por que Rust?** Grande parte de quem usa é gamer, e um app em segundo plano não pode roubar desempenho do jogo:
 
 - ⚡ **Cerca de 0,1% de CPU** com o túnel ligado, somando tudo
-- 🪶 **7,5 MB de RAM** no programa em Rust (a janela do Windows e o WireSock somam mais 126 MB)
+- 🧠 **7,5 MB de RAM** no programa em Rust (a janela do Windows e o WireSock somam mais 126 MB)
 - 📦 **11 MB** de executável, sem Electron e sem instalador
 
 <sub>Medido em um PC com 24 threads, com a janela na bandeja. [Veja a medição completa](https://github.com/michaelrobertt/PhoenixLiveBypass#leve-para-jogar).</sub>
