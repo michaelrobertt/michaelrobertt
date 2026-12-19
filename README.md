@@ -6,7 +6,7 @@
 
 Construo aplicações de ponta a ponta — da ideia ao instalador — com **React**, **TypeScript**, **Node.js**, **Electron** e **Tauri/Rust**, usando IA como alavanca e engenharia na direção.
 
-**Projeto principal:** [KINDRED](https://github.com/michaelrobertt/kindred) — companheiro local para League of Legends.
+**Projeto principal:** [PhoenixLiveBypass](https://github.com/michaelrobertt/PhoenixLiveBypass) — Go Live de volta no Discord Phoenix, em Rust, com cerca de 0,1% de CPU.
 
 </div>
 
@@ -16,7 +16,7 @@ Construo aplicações de ponta a ponta — da ideia ao instalador — com **Reac
 
 Sempre fui fascinado por tecnologia e pelo poder que ela tem de gerar inovação e oportunidades na vida das pessoas. Formado em **Desenvolvimento Web Full Stack pela [Trybe](https://www.betrybe.com/)**, hoje levo projetos do zero ao instalador: interface, regras de negócio, persistência, testes e distribuição.
 
-- 🐺 Mantendo o **[KINDRED](https://github.com/michaelrobertt/kindred)** como projeto principal: app desktop em Tauri 2 + Rust para League of Legends
+- 🔥 Mantendo o **[PhoenixLiveBypass](https://github.com/michaelrobertt/PhoenixLiveBypass)** como projeto principal: app leve em Rust que devolve o Go Live e a câmera no Discord Phoenix
 - 🖥️ Construindo aplicativos **desktop** com Electron, React, TypeScript, Tauri e Rust
 - 🤖 Programo com IA todos os dias: **vibecoding com engenharia**, não no piloto automático
 - 🧩 Interesse em **arquitetura de software**, análise de dados e ferramentas para criadores de conteúdo
@@ -47,31 +47,62 @@ Meu processo, na prática:
 4. **Reviso, refatoro e assumo o código**: se eu não sei explicar uma linha, ela não fica.
 5. **Empacoto e documento** até virar um `.exe` que alguém instala sem pedir ajuda.
 
-Foi assim que o **KINDRED** saiu com 65 testes automatizados, base local cifrada e instalador Windows validado; o **Nappy Bets** com 61 testes, migração de schema e backup automático; e o **Nexus Coach** com overlay estável, atalhos globais e click-through validado em jogo real. IA na velocidade, engenharia na direção.
+Foi assim que o **PhoenixLiveBypass** saiu com 39 testes e consumo medido de cerca de 0,1% de CPU; o **KINDRED** com 65 testes automatizados, base local cifrada e instalador Windows validado; o **Nappy Bets** com 61 testes, migração de schema e backup automático; e o **Nexus Coach** com overlay estável, atalhos globais e click-through validado em jogo real. IA na velocidade, engenharia na direção.
 
 ---
 
 ## 🚀 Projeto principal
 
-### 🐺 [KINDRED](https://github.com/michaelrobertt/kindred)
+### 🔥 [PhoenixLiveBypass](https://github.com/michaelrobertt/PhoenixLiveBypass)
+
+<a href="https://github.com/michaelrobertt/PhoenixLiveBypass"><img src="https://raw.githubusercontent.com/michaelrobertt/PhoenixLiveBypass/main/docs/prints/destaque.png" alt="PhoenixLiveBypass: cerca de 0,1% de CPU, 7,5 MB de RAM no programa em Rust e 11 MB de executável" width="100%" /></a>
 
 <p>
-  <img src="https://img.shields.io/github/v/release/michaelrobertt/kindred?style=flat-square&label=release&color=C8FF3D&labelColor=111315" alt="Versão do KINDRED" />
-  <img src="https://img.shields.io/badge/Windows-10%20%7C%2011%20x64-0078D4?style=flat-square&logo=windows11&logoColor=white" alt="Windows 10 e 11 x64" />
-  <img src="https://img.shields.io/badge/100%25-local-C8FF3D?style=flat-square&labelColor=111315" alt="100% local" />
+  <img src="https://img.shields.io/github/v/release/michaelrobertt/PhoenixLiveBypass?style=flat-square&label=release&color=F97316&labelColor=17110E" alt="Versão do PhoenixLiveBypass" />
+  <img src="https://img.shields.io/badge/CPU-~0%2C1%25-F97316?style=flat-square&labelColor=17110E" alt="Cerca de 0,1% de CPU" />
+  <img src="https://img.shields.io/badge/RAM%20do%20app-7%2C5%20MB-F97316?style=flat-square&labelColor=17110E" alt="7,5 MB de RAM no programa em Rust" />
+  <img src="https://img.shields.io/badge/Feito%20em-Rust-F97316?style=flat-square&logo=rust&logoColor=white&labelColor=17110E" alt="Feito em Rust" />
 </p>
 
-Companheiro local para **League of Legends** no Windows: sessão ao vivo da LCU, contas com login assistido, perfil, campeões, emblemas, amigos e automação de pick/ban por prioridade de rota em uma janela compacta — **sem nuvem, telemetria ou plugins no jogo**.
+Devolve o **Go Live e a câmera** no **Discord Phoenix** para quem está no Brasil. Só o Discord passa por um túnel WireGuard; o jogo e o resto do computador continuam na internet normal.
 
-As contas ficam em uma base local cifrada com **Argon2id + XChaCha20-Poly1305** e modo DPAPI por dispositivo. O app conversa apenas com a LCU, em loopback.
+**Por que Rust?** Grande parte de quem usa é gamer, e um app em segundo plano não pode roubar desempenho do jogo:
 
-`Tauri 2` `Rust` `JavaScript` `LCU` `NSIS` · 65 testes automatizados
+- ⚡ **Cerca de 0,1% de CPU** com o túnel ligado, somando tudo
+- 🪶 **7,5 MB de RAM** no programa em Rust (a janela do Windows e o WireSock somam mais 126 MB)
+- 📦 **11 MB** de executável, sem Electron e sem instalador
 
-[⬇️ Instalador](https://github.com/michaelrobertt/kindred/releases/latest) · [Código-fonte](https://github.com/michaelrobertt/kindred) · [Documentação](https://github.com/michaelrobertt/kindred#recursos)
+<sub>Medido em um PC com 24 threads, com a janela na bandeja. [Veja a medição completa](https://github.com/michaelrobertt/PhoenixLiveBypass#leve-para-jogar).</sub>
+
+| Configurações | Como funciona |
+| --- | --- |
+| <img src="https://raw.githubusercontent.com/michaelrobertt/PhoenixLiveBypass/main/docs/prints/config.png" alt="Janela de configurações do PhoenixLiveBypass" /> | <img src="https://raw.githubusercontent.com/michaelrobertt/PhoenixLiveBypass/main/docs/prints/ajuda.png" alt="Explicação do túnel que vale só para o Discord" /> |
+
+`Rust` `Tauri 2` `WireGuard` `WireSock` `TypeScript` · 39 testes automatizados · fork do [GoLiveBypass](https://github.com/bezumiya/GoLiveBypass)
+
+[⬇️ Baixar para Windows](https://github.com/michaelrobertt/PhoenixLiveBypass/releases/latest) · [Código-fonte](https://github.com/michaelrobertt/PhoenixLiveBypass) · [Como usar](https://github.com/michaelrobertt/PhoenixLiveBypass#como-usar)
 
 ---
 
 ## 🧩 Outros projetos em destaque
+
+### 🎨 [Nexus Coach](https://github.com/michaelrobertt/nexus-coach)
+
+<img src="https://img.shields.io/github/v/release/michaelrobertt/nexus-coach?style=flat-square&label=release&color=4DB5FF&labelColor=1F1F38" alt="Versão do Nexus Coach" />
+
+Overlay de **coaching tático para League of Legends**: uma camada transparente sobre o jogo com desenho em tempo real, click-through, tinta temporária e um mini-quadro tático com Summoner's Rift em alta resolução. Criado a partir da necessidade real do coach [Nappy (@nappybr)](https://www.youtube.com/@nappybr) de explicar estratégias visualmente durante aulas e análises de replay.
+
+São 173 campeões, zonas de alcance, cones, rotas, presets de coaching e atalhos globais — sem injetar código no jogo e sem enviar dados para fora do computador.
+
+`Electron` `JavaScript` `Canvas API` `electron-builder` `Playwright`
+
+[⬇️ Instalador / portátil](https://github.com/michaelrobertt/nexus-coach/releases/latest) · [Código-fonte](https://github.com/michaelrobertt/nexus-coach)
+
+<br />
+
+<img src="https://raw.githubusercontent.com/michaelrobertt/nexus-coach/main/docs/screenshots/mini-quadro.png" alt="Mini-quadro tático do Nexus Coach" width="100%" />
+
+---
 
 ### 🎯 [Nappy Bets](https://github.com/michaelrobertt/NappyBets)
 
@@ -91,21 +122,21 @@ Tudo roda **100% local**, em SQLite: nenhuma conta, nenhum envio de dados para s
 
 ---
 
-### 🎨 [Nexus Coach](https://github.com/michaelrobertt/nexus-coach)
+### 🐺 [KINDRED](https://github.com/michaelrobertt/kindred)
 
-<img src="https://img.shields.io/github/v/release/michaelrobertt/nexus-coach?style=flat-square&label=release&color=4DB5FF&labelColor=1F1F38" alt="Versão do Nexus Coach" />
+<p>
+  <img src="https://img.shields.io/github/v/release/michaelrobertt/kindred?style=flat-square&label=release&color=C8FF3D&labelColor=111315" alt="Versão do KINDRED" />
+  <img src="https://img.shields.io/badge/Windows-10%20%7C%2011%20x64-0078D4?style=flat-square&logo=windows11&logoColor=white" alt="Windows 10 e 11 x64" />
+  <img src="https://img.shields.io/badge/100%25-local-C8FF3D?style=flat-square&labelColor=111315" alt="100% local" />
+</p>
 
-Overlay de **coaching tático para League of Legends**: uma camada transparente sobre o jogo com desenho em tempo real, click-through, tinta temporária e um mini-quadro tático com Summoner's Rift em alta resolução. Criado a partir da necessidade real do coach [Nappy (@nappybr)](https://www.youtube.com/@nappybr) de explicar estratégias visualmente durante aulas e análises de replay.
+Companheiro local para **League of Legends** no Windows: sessão ao vivo da LCU, contas com login assistido, perfil, campeões, emblemas, amigos e automação de pick/ban por prioridade de rota em uma janela compacta — **sem nuvem, telemetria ou plugins no jogo**.
 
-São 173 campeões, zonas de alcance, cones, rotas, presets de coaching e atalhos globais — sem injetar código no jogo e sem enviar dados para fora do computador.
+As contas ficam em uma base local cifrada com **Argon2id + XChaCha20-Poly1305** e modo DPAPI por dispositivo. O app conversa apenas com a LCU, em loopback.
 
-`Electron` `JavaScript` `Canvas API` `electron-builder` `Playwright`
+`Tauri 2` `Rust` `JavaScript` `LCU` `NSIS` · 65 testes automatizados
 
-[⬇️ Instalador / portátil](https://github.com/michaelrobertt/nexus-coach/releases/latest) · [Código-fonte](https://github.com/michaelrobertt/nexus-coach)
-
-<br />
-
-<img src="https://raw.githubusercontent.com/michaelrobertt/nexus-coach/main/docs/screenshots/mini-quadro.png" alt="Mini-quadro tático do Nexus Coach" width="100%" />
+[⬇️ Instalador](https://github.com/michaelrobertt/kindred/releases/latest) · [Código-fonte](https://github.com/michaelrobertt/kindred) · [Documentação](https://github.com/michaelrobertt/kindred#recursos)
 
 ---
 
